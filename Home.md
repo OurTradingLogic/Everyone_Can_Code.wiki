@@ -25,4 +25,3 @@ https://code.visualstudio.com/download
 7. Use 'Shift + F5' to exit the debugger.
 
 `print('Hello Friends')`
-`print('Welcome')`
