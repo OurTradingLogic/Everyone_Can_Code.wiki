@@ -49,6 +49,6 @@ manage software packages. The pip exe exist in python folder:
 2. For uninstall yfinance package, execute the commend
 `pip uninstall yfinance`
 
-> **Note:** If we get an error 'OSError: [WinError 193] %1 is not a valid Win32 application',
-while installing yfinance then please install Python 32 bit instead of 64 bit and try again.
+> **Note:** If we get an error '_OSError: [WinError 193] %1 is not a valid Win32 application_',
+while installing yfinance then please install **Python 32 bit** instead of 64 bit and try again.
  
