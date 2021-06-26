@@ -24,6 +24,5 @@ https://code.visualstudio.com/download
 6. Debug the code by using function key F5, use F10, F11 for Step over
 7. Use 'Shift + F5' to exit the debugger.
 
-`print('Hello Friends')
-
-print('Welcome')`
+`print('Hello Friends')`
+`print('Welcome')`
