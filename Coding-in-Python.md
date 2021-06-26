@@ -31,13 +31,15 @@ https://code.visualstudio.com/download
 > Prerequisite:
 
 **pip**: is a package-management system written in Python used to install and 
-manage software packages. Make sure pip exe path is added in system environment variable path.
+manage software packages.
 
 The pip exe exist in:
 
 * 64bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38\Scripts\pip.exe
 
 * 32bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38-32\Scripts\pip.exe
+
+Make sure pip exe path is added in system environment variable path.
 
 > In VSCode
 1. Open New Terminal `Ctrl + Shift + '`
