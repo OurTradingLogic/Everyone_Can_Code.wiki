@@ -1,7 +1,5 @@
 Developing trading logic in Python language by using Visual Studio Code(VSCode).
 
-***
-
 ## Contents
 1. Basic Python Code Setup in VSCode
 2. Installing new python packages in VSCode
@@ -30,6 +28,8 @@ https://code.visualstudio.com/download
 `print('Welcome')`
 
 > **For more details**, Please refer the link https://youtu.be/iQPbnTteGs4
+
+***
 
 # Installing new python packages in VSCode
 
