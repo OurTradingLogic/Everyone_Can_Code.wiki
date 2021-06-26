@@ -35,13 +35,11 @@ https://code.visualstudio.com/download
 
 > Prerequisite:
 1. pip: is a package-management system written in Python used to install and 
-manage software packages.
+manage software packages. The pip exe exist in python folder:
 
-> > pip exe exist in python folder:
+* 64bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38\Scripts\pip.exe
 
-64bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38\Scripts\pip.exe
-
-32bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38-32\Scripts\pip.exe
+* 32bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38-32\Scripts\pip.exe
 
 2. Make sure pip exe path is exist in system environment variable path.
 > In VSCode
