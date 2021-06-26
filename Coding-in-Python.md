@@ -17,15 +17,10 @@ https://code.visualstudio.com/download
 1. Install Python Extension
 2. Open new file ( Ctrl + N )
 3. Write basic python code
-4. Save that file with extension '.py'
-5. Right click and choose option ‘Run Python File in Terminal’ to run the code
-6. Debug the code by using function key F5, use F10, F11 for Step over
-7. Use 'Shift + F5' to exit the debugger.
-> Sample Code:
-
-`print('Hello Friends')`
-
-`print('Welcome')`
+4. Save that file with extension `.py`
+5. Right click and choose option `Run Python File in Terminal` to run the code
+6. Debug the code by using function key `F5`, use `F10`, `F11` for Step over
+7. Use ' Shift + F5 ' to exit the debugger.
 
 > **For more details**, Please refer the link https://youtu.be/iQPbnTteGs4
 
@@ -51,4 +46,6 @@ manage software packages. The pip exe exist in python folder:
 
 > **Note:** If we get an error '_OSError: [WinError 193] %1 is not a valid Win32 application_',
 while installing yfinance then please install **Python 32 bit** instead of 64 bit and try again.
+
+> **For more details**, Please refer the link https://youtu.be/iQPbnTteGs4
  
