@@ -1,4 +1,4 @@
-Developing trading logic in Python language by using Visual Studio Code ( VSCode ).
+Developing trading logic in Python language by using Visual Studio Code `VSCode`.
 
 ## Contents
 1. Basic Python Code Setup in VSCode
@@ -15,12 +15,12 @@ https://www.python.org/downloads/
 https://code.visualstudio.com/download
 > In VSCode
 1. Install Python Extension
-2. Open new file ( Ctrl + N )
+2. Open new file `Ctrl + N`
 3. Write basic python code
 4. Save that file with extension `.py`
 5. Right click and choose option `Run Python File in Terminal` to run the code
 6. Debug the code by using function key `F5`, use `F10`, `F11` for Step over
-7. Use ( Shift + F5 ) to exit the debugger.
+7. Use `Shift + F5` to exit the debugger.
 
 > **For more details**, Please refer the link https://youtu.be/iQPbnTteGs4
 
@@ -38,7 +38,7 @@ manage software packages. The pip exe exist in python folder:
 
 2. Make sure pip exe path is exist in system environment variable path.
 > In VSCode
-1. Open New Terminal ( Ctrl + Shift + ` )
+1. Open New Terminal `Ctrl + Shift + ``
 2. For install yfinance package, execute the commend 
 `pip install yfinance`
 2. For uninstall yfinance package, execute the commend
