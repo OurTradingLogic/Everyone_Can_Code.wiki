@@ -1,21 +1,21 @@
-Welcome to the Everyone_Can_Code wiki!
+Developing trading logic in Python language by using Visual Studio Code IDE.
 
 ***
 
 ## Contents
-1. Basic Python Code Setup in Visual Studio Code
+1. Basic Python Code Setup in VSCode
 2. Installing new python packages in VSCode
 
 ***
 
-# Basic Python Code Setup in Visual Studio Code
+# Basic Python Code Setup in VSCode
 
 > Prerequisite:
-1. Install python in below link:
+1. Install python in below link
 https://www.python.org/downloads/
 2. Install Visual Studio Code
 https://code.visualstudio.com/download
-> In Visual Studio Code
+> In VSCode
 1. Install Python Extension
 2. Open new file (Ctrl + N)
 3. Write basic python code
