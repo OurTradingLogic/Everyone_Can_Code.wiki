@@ -29,14 +29,15 @@ https://code.visualstudio.com/download
 # Install python packages in VSCode
 
 > Prerequisite:
-1. pip: is a package-management system written in Python used to install and 
-manage software packages. The pip exe exist in python folder:
+pip: is a package-management system written in Python used to install and 
+manage software packages. Make sure pip exe path is added in system environment variable path.
+
+The pip exe exist:
 
 * 64bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38\Scripts\pip.exe
 
 * 32bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38-32\Scripts\pip.exe
 
-2. Make sure pip exe path is added in system environment variable path.
 > In VSCode
 1. Open New Terminal `Ctrl + Shift + '`
 2. For install yfinance package, execute the commend 
