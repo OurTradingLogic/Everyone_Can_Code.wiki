@@ -30,10 +30,10 @@ https://code.visualstudio.com/download
 
 > Prerequisite:
 
-pip: is a package-management system written in Python used to install and 
+**pip**: is a package-management system written in Python used to install and 
 manage software packages. Make sure pip exe path is added in system environment variable path.
 
-The pip exe exist:
+The pip exe exist in:
 
 * 64bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38\Scripts\pip.exe
 
