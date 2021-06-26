@@ -1,4 +1,4 @@
-Developing trading logic in Python language by using Visual Studio Code.
+Developing trading logic in Python language by using Visual Studio Code(VSCode).
 
 ***
 
