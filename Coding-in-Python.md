@@ -29,6 +29,7 @@ https://code.visualstudio.com/download
 # Install python packages in VSCode
 
 > Prerequisite:
+
 pip: is a package-management system written in Python used to install and 
 manage software packages. Make sure pip exe path is added in system environment variable path.
 
