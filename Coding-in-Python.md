@@ -36,7 +36,7 @@ manage software packages. The pip exe exist in python folder:
 
 * 32bit Python: C:\Users\..\AppData\Local\Programs\Python\Python38-32\Scripts\pip.exe
 
-2. Make sure pip exe path is exist in system environment variable path.
+2. Make sure pip exe path is added in system environment variable path.
 > In VSCode
 1. Open New Terminal `Ctrl + Shift + '`
 2. For install yfinance package, execute the commend 
