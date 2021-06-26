@@ -2,7 +2,7 @@ Developing trading logic in Python language by using Visual Studio Code `VSCode`
 
 ## Contents
 1. Basic Python Code Setup in VSCode
-2. Install python packages in VSCode
+2. Install python package in VSCode
 
 ***
 
@@ -26,7 +26,7 @@ https://code.visualstudio.com/download
 
 ***
 
-# Install python packages in VSCode
+# Install python package in VSCode
 
 > Prerequisite:
 
@@ -51,5 +51,5 @@ Make sure pip exe path is added in system environment variable path.
 > **Note:** If we get an error '_OSError: [WinError 193] %1 is not a valid Win32 application_',
 while installing yfinance then please install **Python 32 bit** instead of 64 bit and try again.
 
-> **For more details**, Please refer the link https://youtu.be/iQPbnTteGs4
+> **For more details**, Please refer the link https://youtu.be/zyiKntx7r6c
  
