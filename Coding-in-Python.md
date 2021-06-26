@@ -20,7 +20,7 @@ https://code.visualstudio.com/download
 4. Save that file with extension `.py`
 5. Right click and choose option `Run Python File in Terminal` to run the code
 6. Debug the code by using function key `F5`, use `F10`, `F11` for Step over
-7. Use ' Shift + F5 ' to exit the debugger.
+7. Use ( Shift + F5 ) to exit the debugger.
 
 > **For more details**, Please refer the link https://youtu.be/iQPbnTteGs4
 
